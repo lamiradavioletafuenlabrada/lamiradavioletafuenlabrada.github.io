@@ -9,6 +9,7 @@ import {
   upcomingActivities,
   podcastContent,
   podcastSections,
+  podcastPlatforms,
   podcastEpisodes,
   calendarContent,
   contactContent,
@@ -510,10 +511,20 @@ export default function SitePages({ page }) {
             {podcastContent.intro.split('\n\n').map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
           </PageIntro>
           <section className="podcast-sections" aria-labelledby="podcast-sections-title">
-            <div className="section-heading"><p className="eyebrow">El programa</p><h2 id="podcast-sections-title">¿Qué encontrarás en Todas somos Violeta?</h2></div>
+            <div className="section-heading"><p className="eyebrow">El programa</p><h2 id="podcast-sections-title">¿Qué encontrarás en Efecto Violeta?</h2></div>
             <div className="podcast-section-grid">
               {podcastSections.map((section) => <article className="feature-panel podcast-section-card" key={section.title}><h3>{section.title}</h3><p>{section.description}</p></article>)}
             </div>
+          </section>
+          <section className="podcast-platform-panel" aria-labelledby="podcast-platforms-title">
+            <div className="section-heading"><p className="eyebrow">Escúchanos y míranos</p><h2 id="podcast-platforms-title">Efecto Violeta, también en plataformas</h2></div>
+            <div className="podcast-platforms" aria-label="Plataformas del podcast">
+              {podcastPlatforms.map((platform) => <a className="button button-secondary" key={platform.label} href={platform.href} target="_blank" rel="noopener noreferrer">{platform.label}</a>)}
+            </div>
+          </section>
+          <section className="podcast-episodes-section" aria-labelledby="podcast-episodes-title">
+            <div className="section-heading episode-heading"><p className="eyebrow">Archivo</p><h2 id="podcast-episodes-title">Episodios</h2></div>
+            {podcastEpisodes.length ? <div className="podcast-episodes">{podcastEpisodes.map((episode) => <article className="card podcast-episode" key={episode.title}><img src={episode.image} alt={episode.imageAlt || episode.title} width={episode.width} height={episode.height} loading="lazy" /><div className="card-body"><p className="eyebrow">{episode.date}</p><h3>{episode.title}</h3><p>{episode.description}</p><div className="actions"><a className="button button-secondary" href={episode.spotify}>Escuchar en Spotify</a><a className="button button-secondary" href={episode.youtube}>Ver en YouTube</a></div></div></article>)}</div> : <div className="podcast-empty"><h3>Los primeros episodios están en preparación</h3><p>Esta sección se actualizará con la miniatura, el número de episodio, la fecha, la descripción, la duración y los enlaces para escucharlo o verlo.</p></div>}
           </section>
           <section className="feature-panel podcast-participation" aria-labelledby="podcast-participation-title">
             <p className="eyebrow">Participa</p>
@@ -523,19 +534,6 @@ export default function SitePages({ page }) {
               <a className="button button-secondary" href={podcastContent.cta.href} target="_blank" rel="noopener noreferrer">{podcastContent.cta.label}</a>
               {socialLinks.filter((link) => ['Instagram', 'TikTok'].includes(link.label)).map((link) => <a className="text-link" key={link.href} href={link.href} target="_blank" rel="noopener noreferrer">{link.label}</a>)}
             </div>
-          </section>
-          <section className="feature-panel podcast-platform-panel" aria-labelledby="podcast-platforms-title">
-            <p className="eyebrow">Cuando publiquemos</p>
-            <h2 id="podcast-platforms-title">Escúchanos y míranos</h2>
-            <p>{podcastContent.platformsText}</p>
-            <div className="podcast-platforms" aria-label="Plataformas previstas para el podcast">
-              <span className="button button-disabled" aria-disabled="true">Spotify</span>
-              <a className="button button-secondary" href={socialLinks.find((link) => link.label === 'YouTube')?.href} target="_blank" rel="noopener noreferrer">YouTube</a>
-            </div>
-          </section>
-          <section className="podcast-episodes-section" aria-labelledby="podcast-episodes-title">
-            <div className="section-heading episode-heading"><p className="eyebrow">Archivo</p><h2 id="podcast-episodes-title">Episodios</h2></div>
-            {podcastEpisodes.length ? <div className="podcast-episodes">{podcastEpisodes.map((episode) => <article className="card podcast-episode" key={episode.title}><img src={episode.image} alt={episode.imageAlt || episode.title} width={episode.width} height={episode.height} loading="lazy" /><div className="card-body"><p className="eyebrow">{episode.date}</p><h3>{episode.title}</h3><p>{episode.description}</p><div className="actions"><a className="button button-secondary" href={episode.spotify}>Escuchar en Spotify</a><a className="button button-secondary" href={episode.youtube}>Ver en YouTube</a></div></div></article>)}</div> : <div className="podcast-empty"><h3>Los primeros episodios están en preparación</h3><p>Esta sección se actualizará con la miniatura, el número de episodio, la fecha, la descripción, la duración y los enlaces para escucharlo o verlo.</p></div>}
           </section>
         </section>
       );

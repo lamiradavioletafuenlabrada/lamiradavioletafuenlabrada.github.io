@@ -248,10 +248,9 @@ export const upcomingActivities = [
 ];
 
 export const podcastContent = {
-  title: 'Todas somos Violeta',
-  intro: 'Estamos preparando el podcast de La Mirada Violeta: un espacio de conversación, humor, divulgación y participación en el que hablaremos de feminismo, cultura, actualidad, historia y de las experiencias que nos atraviesan como mujeres.\n\nQueremos que sea también un lugar abierto a nuestra comunidad, donde compartir preguntas, historias, recomendaciones y voces diferentes.',
+  title: 'Efecto Violeta',
+  intro: 'Bienvenida a nuestro primer podcast de La Mirada Violeta: un espacio de conversación, humor, divulgación y participación en el que hablaremos de feminismo, cultura, actualidad, historia y de las experiencias que nos atraviesan como mujeres.',
   participation: 'Queremos que parte del podcast se construya con vosotras. Podréis enviarnos dudas, preguntas, historias, temas que os gustaría que tratáramos y propuestas a través de nuestras redes sociales.',
-  platformsText: 'Estamos preparando los primeros episodios. Cuando estén disponibles podrás escucharlos y verlos desde aquí.',
   cta: {
     label: 'Déjanos tus ideas aquí',
     href: 'https://forms.gle/jvptTa7dFfjkjGQc6',
@@ -259,14 +258,20 @@ export const podcastContent = {
 };
 
 export const podcastSections = [
-  { title: 'Consultorio Violeta', description: 'Dudas, historias, situaciones y preguntas que nos hagáis llegar a través de nuestras redes. Un espacio para conversar, compartir puntos de vista y pensar juntas.' },
-  { title: 'Descubre a...', description: 'Historias de mujeres que dejaron huella y que no siempre ocuparon el lugar que merecían en los libros de historia.' },
-  { title: 'Dato mata relato', description: 'Datos, cifras e información para poner contexto a algunos de los debates y discursos que encontramos a nuestro alrededor.' },
-  { title: 'Entrevistas', description: 'Conversaciones con mujeres, profesionales, creadoras, activistas y personas que tengan experiencias o conocimientos que merezca la pena escuchar.' },
-  { title: 'Recomendaciones violetas', description: 'Libros, series, películas, documentales, podcasts y propuestas culturales que nos hayan hecho pensar, aprender o disfrutar.' },
-  { title: 'Agenda Violeta', description: 'Un repaso a próximas actividades de La Mirada Violeta y a otras propuestas feministas que puedan resultar interesantes.' },
-  { title: 'El tema sobre la mesa', description: 'Un espacio para debatir juntas sobre temas de actualidad, feminismo, sociedad y experiencias cotidianas.' },
-  { title: 'Horóscopo Violeta', description: 'Nuestro rincón menos serio: un horóscopo en clave de humor para terminar —o empezar— con una sonrisa.' },
+  { title: 'Consultorio Violeta', description: 'Dudas y preguntas de nuestra comunidad para conversar y pensar juntas.' },
+  { title: 'Descubre a...', description: 'Mujeres que dejaron huella y no siempre aparecen en los libros de historia.' },
+  { title: 'Dato mata relato', description: 'Datos para poner contexto a los debates y discursos de nuestro alrededor.' },
+  { title: 'Entrevistas', description: 'Conversaciones con mujeres, profesionales, creadoras y activistas.' },
+  { title: 'Recomendaciones violetas', description: 'Libros, series, películas, documentales y propuestas culturales.' },
+  { title: 'Agenda Violeta', description: 'Próximas actividades de La Mirada Violeta y otras propuestas feministas.' },
+  { title: 'El tema sobre la mesa', description: 'Debates sobre actualidad, feminismo, sociedad y experiencias cotidianas.' },
+  { title: 'Horóscopo Violeta', description: 'Un horóscopo en clave de humor para terminar con una sonrisa.' },
+];
+
+export const podcastPlatforms = [
+  { label: 'Spotify', href: 'https://open.spotify.com/' },
+  { label: 'YouTube', href: 'https://www.youtube.com/@lamiradavioletafuenla' },
+  { label: 'iVoox', href: 'https://www.ivoox.com/' },
 ];
 
 // Add future episodes here without changing the podcast page structure.
