@@ -272,14 +272,14 @@ export const podcastPlatforms = [
   {
     label: 'Spotify',
     href: 'https://open.spotify.com/episode/7EaJ4JkhtQm5KAaBZlGhdI?si=qFdyKeVdQFu2S5e46NVN7Q',
-    embedUrl: 'https://open.spotify.com/embed/episode/7EaJ4JkhtQm5KAaBZlGhdI?utm_source=generator',
     description: 'Escucha el episodio en Spotify.',
+    previewTitle: 'Efecto Violeta en Spotify',
   },
   {
     label: 'YouTube',
     href: 'https://youtu.be/id1fN3ps2Mg',
-    embedUrl: 'https://www.youtube-nocookie.com/embed/id1fN3ps2Mg',
     description: 'Mira el episodio en YouTube.',
+    previewTitle: 'Efecto Violeta en YouTube',
   },
   {
     label: 'iVoox',

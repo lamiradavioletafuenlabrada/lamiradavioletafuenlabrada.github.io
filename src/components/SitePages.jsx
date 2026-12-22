@@ -521,8 +521,7 @@ export default function SitePages({ page }) {
             <div className="podcast-platforms" aria-label="Plataformas del podcast">
               {podcastPlatforms.map((platform) => <article className={`podcast-platform-card podcast-platform-${platform.label.toLowerCase()}`} key={platform.label}>
                 <div className="podcast-platform-card-header"><p className="eyebrow">{platform.label}</p><span aria-hidden="true">●</span></div>
-                {platform.embedUrl && <iframe title={`Previsualización de Efecto Violeta en ${platform.label}`} src={platform.embedUrl} loading="lazy" allow={platform.label === 'Spotify' ? 'autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture' : 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share'} allowFullScreen />}
-                {!platform.embedUrl && <div className="podcast-platform-link-preview"><strong>{platform.previewTitle}</strong><p>Primer episodio disponible para escuchar.</p></div>}
+                <div className="podcast-platform-link-preview"><strong>{platform.previewTitle || `Efecto Violeta en ${platform.label}`}</strong><p>Primer episodio disponible para escuchar.</p></div>
                 <p className="podcast-platform-description">{platform.description}</p>
                 <a className="button button-secondary" href={platform.href} target="_blank" rel="noopener noreferrer">Abrir en {platform.label}</a>
               </article>)}

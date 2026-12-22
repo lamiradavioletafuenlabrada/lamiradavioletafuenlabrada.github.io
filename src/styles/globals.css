@@ -264,9 +264,6 @@ figcaption { color: var(--color-text-muted); margin-top: var(--space-sm); font-s
 .podcast-platform-card-header { display: flex; align-items: center; justify-content: space-between; padding: var(--space-md) var(--space-md) var(--space-sm); }
 .podcast-platform-card-header .eyebrow { margin: 0; }
 .podcast-platform-card-header span { color: var(--color-primary-light); font-size: .75rem; }
-.podcast-platform-card iframe { display: block; width: 100%; border: 0; }
-.podcast-platform-spotify iframe { height: 152px; }
-.podcast-platform-youtube iframe { aspect-ratio: 16 / 9; height: auto; }
 .podcast-platform-link-preview { display: flex; min-height: 152px; flex-direction: column; justify-content: center; padding: var(--space-lg); background: linear-gradient(135deg, var(--color-lavender-light), var(--color-lavender)); }
 .podcast-platform-link-preview strong { color: var(--color-primary-dark); font-family: var(--font-heading); font-size: 1.45rem; font-weight: 400; }
 .podcast-platform-link-preview p { margin: var(--space-xs) 0 0; color: var(--color-text-muted); }
