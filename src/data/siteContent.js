@@ -269,9 +269,24 @@ export const podcastSections = [
 ];
 
 export const podcastPlatforms = [
-  { label: 'Spotify', href: 'https://open.spotify.com/' },
-  { label: 'YouTube', href: 'https://www.youtube.com/@lamiradavioletafuenla' },
-  { label: 'iVoox', href: 'https://www.ivoox.com/' },
+  {
+    label: 'Spotify',
+    href: 'https://open.spotify.com/episode/7EaJ4JkhtQm5KAaBZlGhdI?si=qFdyKeVdQFu2S5e46NVN7Q',
+    embedUrl: 'https://open.spotify.com/embed/episode/7EaJ4JkhtQm5KAaBZlGhdI?utm_source=generator',
+    description: 'Escucha el episodio en Spotify.',
+  },
+  {
+    label: 'YouTube',
+    href: 'https://youtu.be/id1fN3ps2Mg',
+    embedUrl: 'https://www.youtube-nocookie.com/embed/id1fN3ps2Mg',
+    description: 'Mira el episodio en YouTube.',
+  },
+  {
+    label: 'iVoox',
+    href: 'https://www.ivoox.com/podcast-efecto-violeta_sq_f13265891_1.html',
+    description: 'Escucha el episodio y sigue el podcast en iVoox.',
+    previewTitle: 'Efecto Violeta en iVoox',
+  },
 ];
 
 // Add future episodes here without changing the podcast page structure.

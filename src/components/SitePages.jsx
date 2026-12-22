@@ -519,7 +519,13 @@ export default function SitePages({ page }) {
           <section className="podcast-platform-panel" aria-labelledby="podcast-platforms-title">
             <div className="section-heading"><p className="eyebrow">Escúchanos y míranos</p><h2 id="podcast-platforms-title">Efecto Violeta, también en plataformas</h2></div>
             <div className="podcast-platforms" aria-label="Plataformas del podcast">
-              {podcastPlatforms.map((platform) => <a className="button button-secondary" key={platform.label} href={platform.href} target="_blank" rel="noopener noreferrer">{platform.label}</a>)}
+              {podcastPlatforms.map((platform) => <article className={`podcast-platform-card podcast-platform-${platform.label.toLowerCase()}`} key={platform.label}>
+                <div className="podcast-platform-card-header"><p className="eyebrow">{platform.label}</p><span aria-hidden="true">●</span></div>
+                {platform.embedUrl && <iframe title={`Previsualización de Efecto Violeta en ${platform.label}`} src={platform.embedUrl} loading="lazy" allow={platform.label === 'Spotify' ? 'autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture' : 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share'} allowFullScreen />}
+                {!platform.embedUrl && <div className="podcast-platform-link-preview"><strong>{platform.previewTitle}</strong><p>Primer episodio disponible para escuchar.</p></div>}
+                <p className="podcast-platform-description">{platform.description}</p>
+                <a className="button button-secondary" href={platform.href} target="_blank" rel="noopener noreferrer">Abrir en {platform.label}</a>
+              </article>)}
             </div>
           </section>
           <section className="podcast-episodes-section" aria-labelledby="podcast-episodes-title">
